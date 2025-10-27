@@ -1,6 +1,12 @@
-# 🎤 SciTalk Frontend
-
-AI-powered voice transcription and scientific text processing - Vue.js frontend.
+<div align="center">
+  <img src="public/scitalk-logo.svg" alt="SciTalk Logo" width="120" height="120">
+  
+  # SciTalk Frontend
+  
+  **AI-powered voice transcription and scientific text processing**
+  
+  Vue.js frontend application
+</div>
 
 ## 🚀 Quick Start
 

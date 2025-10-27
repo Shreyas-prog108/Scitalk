@@ -14,7 +14,7 @@
     <nav class="navbar">
       <div class="nav-content">
         <div class="logo">
-          <span class="logo-icon">🎤</span>
+          <img src="/scitalk-logo.svg" alt="SciTalk Logo" class="logo-icon">
           <span class="logo-text">SciTalk</span>
         </div>
         <button @click="goToRecorder" class="nav-cta">
@@ -148,7 +148,7 @@
         <div class="footer-content">
           <div class="footer-brand">
             <div class="logo">
-              <span class="logo-icon">🎤</span>
+              <img src="/scitalk-logo.svg" alt="SciTalk Logo" class="logo-icon">
               <span class="logo-text">SciTalk</span>
             </div>
             <p class="footer-tagline">AI-Powered Voice to Text for Science</p>
@@ -396,8 +396,14 @@ const getParticleStyle = (_n: number) => {
 }
 
 .logo-icon {
-  font-size: 2rem;
+  width: 2.5rem;
+  height: 2.5rem;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.2));
+  transition: transform 0.3s ease;
+}
+
+.logo:hover .logo-icon {
+  transform: rotate(5deg) scale(1.05);
 }
 
 .logo-text {

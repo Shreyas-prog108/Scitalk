@@ -7,7 +7,7 @@
       
       <div class="header">
         <h1 class="app-title">
-          <span class="icon">🎤</span>
+          <img src="/scitalk-logo.svg" alt="SciTalk Logo" class="icon">
           SciTalk
         </h1>
         <p class="subtitle">AI-Powered Voice to Text for Science</p>
@@ -535,8 +535,14 @@ ${stripHtml(processedResponse.value)}
 }
 
 .app-title .icon {
-  font-size: 2.5rem;
+  width: 3rem;
+  height: 3rem;
   filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+  transition: transform 0.3s ease;
+}
+
+.app-title:hover .icon {
+  transform: rotate(5deg) scale(1.05);
 }
 
 .subtitle {

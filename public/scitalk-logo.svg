@@ -1,0 +1,80 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#6366F1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#60A5FA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A78BFA;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#gradient1)" opacity="0.1"/>
+  
+  <!-- Outer orbit ring -->
+  <circle cx="256" cy="256" r="180" stroke="url(#gradient1)" stroke-width="3" fill="none" opacity="0.3"/>
+  
+  <!-- Molecule/Atom structure -->
+  <g filter="url(#glow)">
+    <!-- Central atom -->
+    <circle cx="256" cy="256" r="32" fill="url(#gradient1)"/>
+    
+    <!-- Electron orbits -->
+    <ellipse cx="256" cy="256" rx="120" ry="60" stroke="url(#gradient2)" stroke-width="2.5" fill="none" opacity="0.6" transform="rotate(45 256 256)"/>
+    <ellipse cx="256" cy="256" rx="120" ry="60" stroke="url(#gradient2)" stroke-width="2.5" fill="none" opacity="0.6" transform="rotate(-45 256 256)"/>
+    
+    <!-- Electrons -->
+    <circle cx="376" cy="256" r="16" fill="url(#gradient2)"/>
+    <circle cx="136" cy="256" r="16" fill="url(#gradient2)"/>
+    <circle cx="341" cy="341" r="14" fill="url(#gradient2)" opacity="0.8"/>
+    <circle cx="171" cy="171" r="14" fill="url(#gradient2)" opacity="0.8"/>
+  </g>
+  
+  <!-- Sound waves emanating from center -->
+  <g opacity="0.5">
+    <!-- Left waves -->
+    <path d="M 80 220 Q 60 256, 80 292" stroke="url(#gradient1)" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M 50 200 Q 20 256, 50 312" stroke="url(#gradient1)" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 25 180 Q -10 256, 25 332" stroke="url(#gradient1)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+    
+    <!-- Right waves -->
+    <path d="M 432 220 Q 452 256, 432 292" stroke="url(#gradient1)" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M 462 200 Q 492 256, 462 312" stroke="url(#gradient1)" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 487 180 Q 522 256, 487 332" stroke="url(#gradient1)" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  
+  <!-- Microphone icon in center -->
+  <g transform="translate(256, 256)">
+    <!-- Mic body -->
+    <rect x="-18" y="-35" width="36" height="50" rx="18" fill="white" opacity="0.9"/>
+    <rect x="-14" y="-32" width="28" height="44" rx="14" fill="url(#gradient1)"/>
+    
+    <!-- Mic stand -->
+    <line x1="0" y1="15" x2="0" y2="40" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+    <path d="M -20 40 L 20 40" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+    
+    <!-- Mic details -->
+    <line x1="-10" y1="-25" x2="10" y2="-25" stroke="white" stroke-width="1.5" opacity="0.3"/>
+    <line x1="-10" y1="-15" x2="10" y2="-15" stroke="white" stroke-width="1.5" opacity="0.3"/>
+    <line x1="-10" y1="-5" x2="10" y2="-5" stroke="white" stroke-width="1.5" opacity="0.3"/>
+  </g>
+  
+  <!-- Decorative particles -->
+  <circle cx="140" cy="100" r="4" fill="url(#gradient2)" opacity="0.6"/>
+  <circle cx="372" cy="100" r="3" fill="url(#gradient2)" opacity="0.5"/>
+  <circle cx="420" cy="380" r="4" fill="url(#gradient2)" opacity="0.6"/>
+  <circle cx="92" cy="380" r="3" fill="url(#gradient2)" opacity="0.5"/>
+  <circle cx="100" cy="256" r="3" fill="url(#gradient2)" opacity="0.4"/>
+  <circle cx="412" cy="256" r="3" fill="url(#gradient2)" opacity="0.4"/>
+</svg>
+
